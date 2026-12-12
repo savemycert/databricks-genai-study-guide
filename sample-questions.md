@@ -86,7 +86,7 @@ For many more, with the same explanation on every option, use the [Databricks Ge
 
 *Design Applications*
 
-**A Generative AI Engineer is building a chain that receives an employee's question as a plain string and must return a plain-text answer grounded in the company's travel policy documents, which are already chunked into a Vector Search index. The policies change every few weeks, and answers must reflect the current text without retraining any model. Which sequence of chain components meets these requirements?** Choose one.
+**A Generative AI Engineer is building a chain that receives an employee's question as a plain string and must return a plain-text answer grounded in the company's travel policy documents, which are already chunked into an AI Search index. The policies change every few weeks, and answers must reflect the current text without retraining any model. Which sequence of chain components meets these requirements?** Choose one.
 
 - **a.** Retriever over the policy index, prompt template that inserts the passages, chat model, string output parser
 - **b.** Prompt template with the question, chat model, retriever over the policy index, string output parser
@@ -243,11 +243,11 @@ For many more, with the same explanation on every option, use the [Databricks Ge
 
 *Application Development*
 
-**A Generative AI Engineer is building a document Q&A app on Databricks. The flow is fixed and linear: retrieve chunks from a Vector Search index, fill a prompt template, call a chat model and parse the reply into a field. The engineer wants ready-made, swappable components for each of those steps instead of writing glue code. Which tool fits best?** Choose one.
+**A Generative AI Engineer is building a document Q&A app on Databricks. The flow is fixed and linear: retrieve chunks from an AI Search index, fill a prompt template, call a chat model and parse the reply into a field. The engineer wants ready-made, swappable components for each of those steps instead of writing glue code. Which tool fits best?** Choose one.
 
-- **a.** DSPy, compiling the prompt template steps against a metric and labeled examples
+- **a.** Hugging Face Transformers, running the chat model in a text-generation pipeline
 - **b.** MLflow Tracing, recording the retriever, prompt and chat model calls as spans
-- **c.** Hugging Face Transformers, running the chat model in a text-generation pipeline
+- **c.** DSPy, compiling the prompt template steps against a metric and labeled examples
 - **d.** LangChain, chaining a retriever, prompt template, chat model and output parser
 
 <details>
@@ -255,9 +255,9 @@ For many more, with the same explanation on every option, use the [Databricks Ge
 
 **Answer: d**
 
-- **a** ❌ DSPy optimizes prompts and modules against a metric. The scenario has no metric or training set and asks only for ready-made components to wire together.
+- **a** ❌ Transformers loads and runs models. It offers no retriever, prompt template or output-parser components to assemble a RAG flow.
 - **b** ❌ Tracing observes an application that already exists; it does not supply the components that make up the chain.
-- **c** ❌ Transformers loads and runs models. It offers no retriever, prompt template or output-parser components to assemble a RAG flow.
+- **c** ❌ DSPy optimizes prompts and modules against a metric. The scenario has no metric or training set and asks only for ready-made components to wire together.
 - **d** ✅ LangChain provides exactly these building blocks and composes them into a chain, with Databricks integrations for the retriever and the chat model.
 
 **The concept.** LangChain is the general-purpose framework for composing LLM application components into chains.
@@ -589,7 +589,7 @@ For many more, with the same explanation on every option, use the [Databricks Ge
 
 </details>
 
-📖 Learn this topic: [Databricks GenAI Engineer: Mosaic AI Vector Search Indexes, Endpoints, Querying and Sizing](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/databricks-genai-mosaic-ai-vector-search/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)
+📖 Learn this topic: [Databricks GenAI Engineer: AI Search (formerly Vector Search) Indexes, Endpoints, Querying and Sizing](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/databricks-genai-mosaic-ai-vector-search/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)
 
 ---
 

@@ -141,7 +141,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
   - Must know: load_context runs once per load (clients, tokenizers, artifact files); predict runs per request; __init__ state is pickled when you log an instance.
 - [ ] **Mosaic AI Vector Search**
   <br>Create and query a Vector Search index; Explain the key concepts and components of Mosaic AI Vector Search; Configure vector search for a particular solution based on number of embeddings, update frequency, latency, and cost requirements.
-  - 📖 Lesson: [Databricks GenAI Engineer: Mosaic AI Vector Search Indexes, Endpoints, Querying and Sizing](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/databricks-genai-mosaic-ai-vector-search/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)
+  - 📖 Lesson: [Databricks GenAI Engineer: AI Search (formerly Vector Search) Indexes, Endpoints, Querying and Sizing](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/databricks-genai-mosaic-ai-vector-search/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)
   - Must know: An endpoint is serving compute that hosts up to 50 indexes; each index is a Unity Catalog object governed with grants.
   - Must know: Delta Sync follows a Delta table (Databricks-computed or self-managed embeddings); Direct Vector Access has no table and changes only through upsert and delete calls.
 - [ ] **Model serving, access control, batch inference and memory**
