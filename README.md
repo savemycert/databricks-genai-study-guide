@@ -1,8 +1,8 @@
 # Databricks GenAI Study Guide: Databricks Certified Generative AI Engineer Associate
 
-A free, open study guide for the **Databricks Certified Generative AI Engineer Associate (Databricks GenAI)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **Databricks Certified Generative AI Engineer Associate (Databricks GenAI)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -65,11 +65,11 @@ That is 6 domains and 15 topics. Spend your time in proportion to the weights: t
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Design Applications
 
-**Weight: 14%.** Designing LLM applications: prompts that produce a required format, model tasks for a business need, chain components, multi-stage tool use and when to use Agent Bricks. Official weighting 14%.
+**Weight: 14%.** Designing LLM applications: prompts that produce a required format, model tasks for a business need, chain components, multi-stage tool use and when to use Agent Bricks.
 
 📝 Revision notes: [Domain 1: Design Applications](notes/domain-1-design-applications.md)
 
@@ -86,7 +86,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Data Preparation
 
-**Weight: 14%.** Preparing knowledge for RAG: choosing source documents, extracting and filtering content, chunking strategies, writing chunks to Delta tables in Unity Catalog, evaluating retrieval and re-ranking. Official weighting 14%.
+**Weight: 14%.** Preparing knowledge for RAG: choosing source documents, extracting and filtering content, chunking strategies, writing chunks to Delta tables in Unity Catalog, evaluating retrieval and re-ranking.
 
 📝 Revision notes: [Domain 2: Data Preparation](notes/domain-2-data-preparation.md)
 
@@ -103,7 +103,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Application Development
 
-**Weight: 30%.** Building the application: frameworks such as LangChain, prompt augmentation and engineering, quality and safety assessment, guardrails, choosing LLMs and embedding models, and agentic systems with MLflow, Agent Framework and Genie. Official weighting 30%.
+**Weight: 30%.** Building the application: frameworks such as LangChain, prompt augmentation and engineering, quality and safety assessment, guardrails, choosing LLMs and embedding models, and agentic systems with MLflow, Agent Framework and Genie.
 
 📝 Revision notes: [Domain 3: Application Development](notes/domain-3-application-development.md)
 
@@ -130,7 +130,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 4: Assembling and Deploying Applications
 
-**Weight: 22%.** Assembling and deploying: pyfunc chains, RAG application elements, registering to Unity Catalog, Mosaic AI Vector Search, Model Serving and Foundation Model APIs, ai_query() batch inference, memory stores, CI/CD, prompt lifecycle, MCP servers and user interfaces. Official weighting 22%.
+**Weight: 22%.** Assembling and deploying: pyfunc chains, RAG application elements, registering to Unity Catalog, Mosaic AI Vector Search, Model Serving and Foundation Model APIs, ai_query() batch inference, memory stores, CI/CD, prompt lifecycle, MCP servers and user interfaces.
 
 📝 Revision notes: [Domain 4: Assembling and Deploying Applications](notes/domain-4-assembling-and-deploying-applications.md)
 
@@ -157,7 +157,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 5: Governance
 
-**Weight: 8%.** Governance for GenAI: masking and guardrails against malicious input, licensing of data sources, and mitigating problematic text in source data. Official weighting 8%.
+**Weight: 8%.** Governance for GenAI: masking and guardrails against malicious input, licensing of data sources, and mitigating problematic text in source data.
 
 📝 Revision notes: [Domain 5: Governance](notes/domain-5-governance.md)
 
@@ -169,7 +169,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 6: Evaluation and Monitoring
 
-**Weight: 12%.** Evaluating and monitoring: quantitative model selection, agent evaluation with MLflow scoring, tracing and custom scorers, judges and ground truth, SME feedback, inference tables, Agent Monitoring, AI Gateway and cost control. Official weighting 12%.
+**Weight: 12%.** Evaluating and monitoring: quantitative model selection, agent evaluation with MLflow scoring, tracing and custom scorers, judges and ground truth, SME feedback, inference tables, Agent Monitoring, AI Gateway and cost control.
 
 📝 Revision notes: [Domain 6: Evaluation and Monitoring](notes/domain-6-evaluation-and-monitoring.md)
 
@@ -186,10 +186,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for Databricks GenAI
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [Databricks GenAI revision notes](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [Databricks GenAI revision notes](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [Databricks GenAI practice questions](https://www.savemycert.com/practice/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [Databricks GenAI mock exam](https://www.savemycert.com/mocks/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [Databricks GenAI mock exam](https://www.savemycert.com/mocks/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [Databricks GenAI cheat sheet](https://www.savemycert.com/cheat-sheet/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -200,9 +200,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [Databricks Certified Generative AI Engineer Associate exam page and guide](https://www.databricks.com/learn/certification/genai-engineer-associate): the official source (Databricks)
 - [Databricks GenAI certification overview](https://www.savemycert.com/certifications/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide)
-- [Databricks GenAI revision notes](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide): every lesson, free to read
+- [Databricks GenAI revision notes](https://www.savemycert.com/revision/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide): every lesson, free with an account
 - [Databricks GenAI practice questions](https://www.savemycert.com/practice/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide): with an explanation on every option
-- [Databricks GenAI mock exams](https://www.savemycert.com/mocks/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide): full-length and timed
+- [Databricks GenAI mock exams](https://www.savemycert.com/mocks/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [Databricks GenAI cheat sheet](https://www.savemycert.com/cheat-sheet/databricks-generative-ai-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=databricks-genai-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
